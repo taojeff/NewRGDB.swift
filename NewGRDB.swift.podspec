@@ -1,19 +1,15 @@
 Pod::Spec.new do |s|
-  s.name     = 'NewRGDB.swift'
+  s.name     = 'NewGRDB.swift'
   s.version  = '7.10.0'
-  
   s.license  = { :type => 'MIT', :file => 'LICENSE' }
   s.summary  = 'A toolkit for SQLite databases, with a focus on application development.'
-  s.homepage = 'https://github.com/groue/GRDB.swift'
+  s.homepage = 'https://github.com/taojeff/NewRGDB.swift.git'
   s.author   = { 'Gwendal Roué' => 'gr@pierlis.com' }
-  s.source   = { :git => 'https://github.com/groue/GRDB.swift.git', :tag => "v#{s.version}" }
+  s.source   = { :git => 'https://github.com/taojeff/NewRGDB.swift.git', :tag => "v#{s.version}" }
   s.module_name = 'GRDB'
   
-  s.swift_versions = ['6.1']
+  s.swift_versions = ['5.9','6.0','6.1']
   s.ios.deployment_target = '13.0'
-  s.osx.deployment_target = '10.15'
-  s.watchos.deployment_target = '7.0'
-  s.tvos.deployment_target = '13.0'
   s.default_subspec  = 'standard'
   
   s.subspec 'standard' do |ss|
